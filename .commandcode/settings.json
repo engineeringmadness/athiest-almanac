@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "canvas_apply",
+      "powershell",
+      "canvas_assets",
+      "canvas_artboards"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

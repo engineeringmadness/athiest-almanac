@@ -1,0 +1,3 @@
+- For repeated list items, prefer one primary bulk action that applies to all items over separate per-item actions or extra choice menus; when the bulk flow covers the use case, remove the granular alternatives. Confidence: 0.85
+- Expects visual/UI design to be bold, creative, and high-impact; a clean but conservative or merely minimal treatment reads as insufficient ("not creative enough", "Impact is not there") and will trigger a redesign request, even when the overall page direction is liked. Confidence: 0.7
+- Favors sparse, non-redundant UI text; when quoting a rendered label with a terse Remove instruction, delete it: the user prunes eyebrows and restating microcopy rather than treating them as helpful structure. Confidence: 0.6
