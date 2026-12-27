@@ -89,9 +89,8 @@ a {
 /* ---------- Hero: almanac cover ---------- */
 
 .hero {
-  padding: 72px 0 88px;
+  padding: 72px 0 0;
   border-top: 3px double var(--line-mid);
-  border-bottom: 3px double var(--line-mid);
 }
 
 .hero-copy {
@@ -166,7 +165,8 @@ a {
 
 .t-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
 }
 
 .t-row {
@@ -358,6 +358,7 @@ a {
 
   .t-grid {
     grid-template-columns: 1fr;
+    grid-auto-flow: row;
   }
 
   .t-row {

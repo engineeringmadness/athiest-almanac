@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <>
       <header className="nav">
-        <span className="nav-wordmark">THE GODLESS ALMANAC</span>
+        <span className="nav-wordmark">THE ATHEIST ALMANAC</span>
       </header>
 
       <main>
@@ -29,8 +29,7 @@ export default function HomePage() {
               </a>
             </div>
             <p className="cta-note">
-              Downloads one calendar file with all five yearly events. To put it
-              in Google Calendar: Settings → Import &amp; export → Import, then
+              To put it in Google Calendar: Settings → Import &amp; export → Import, then
               choose the downloaded file.
             </p>
           </div>

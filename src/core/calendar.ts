@@ -36,6 +36,21 @@ export const people: Person[] = [
     belief: `Hawking was an outspoken atheist. In The Grand Design he wrote that it is not necessary to invoke God to light the blue touch paper and set the universe going, and in Brief Answers to the Big Questions he called heaven "a fairy story for people afraid of the dark."`,
   },
   {
+    id: 'dawkins',
+    name: 'Richard Dawkins',
+    shortDate: 'MAR 26',
+    month: 3,
+    day: 26,
+    birthYear: 1941,
+    birthLabel: 'March 26, 1941',
+    lifespan: 'March 26, 1941 - Present',
+    field: 'Evolutionary biology and ethology',
+    panelMeta: 'Biologist · b. 1941',
+    bio: `Evolutionary biologist, ethologist and popular-science writer. His 1976 book The Selfish Gene reframed evolution around the gene as the unit of selection and introduced the idea of the "meme"; later works including The Blind Watchmaker and Climbing Mount Improbable defended natural selection as the explanation for life's apparent design. He was Oxford's Professor for the Public Understanding of Science from 1995 to 2008, and The God Delusion made him the most prominent and controversial atheist voice of his generation.`,
+    stance: 'ATHEIST',
+    belief: `Dawkins is one of the most prominent and outspoken atheists of his generation. In The God Delusion he wrote: "We are all atheists about most of the gods that humanity has ever believed in. Some of us just go one god further." He argues that faith is belief without evidence and that religious doctrine deserves no special exemption from rational criticism.`,
+  },
+  {
     id: 'feynman',
     name: 'Richard Feynman',
     shortDate: 'MAY 11',
@@ -103,6 +118,7 @@ export const people: Person[] = [
 
 const portraitFiles: Record<string, string> = {
   hawking: '/stephen_hawking.webp',
+  dawkins: '/dawkins.jpg',
   feynman: '/RichardFeynman.jpg',
   turing: '/Alan_Turing_Aged_16.jpg',
   franklin: '/rosalind.jpg',
@@ -147,10 +163,10 @@ export function buildIcs(): string {
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//The Godless Almanac//EN',
+    'PRODID:-//The Atheist Almanac//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    'X-WR-CALNAME:The Godless Almanac',
+    'X-WR-CALNAME:The Atheist Almanac',
   ]
 
   for (const p of people) {
@@ -160,13 +176,13 @@ export function buildIcs(): string {
 
     lines.push(
       'BEGIN:VEVENT',
-      `UID:${p.id}-birthday@godless-almanac`,
+      `UID:${p.id}-birthday@atheist-almanac`,
       `DTSTAMP:${stamp}`,
       `DTSTART;VALUE=DATE:${ymd(start)}`,
       `DTEND;VALUE=DATE:${ymd(end)}`,
       'RRULE:FREQ=YEARLY',
       `SUMMARY:${p.name}'s birthday`,
-      `DESCRIPTION:Birth anniversary of ${p.name} (${years}). ${p.field}. Added from The Godless Almanac.`,
+      `DESCRIPTION:Birth anniversary of ${p.name} (${years}). ${p.field}. Added from The Atheist Almanac.`,
       'END:VEVENT',
     )
   }
@@ -181,7 +197,7 @@ export function downloadIcs(): void {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
   a.href = url
-  a.download = 'godless-almanac.ics'
+  a.download = 'atheist-almanac.ics'
   document.body.appendChild(a)
   a.click()
   a.remove()
